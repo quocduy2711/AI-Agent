@@ -1,0 +1,29 @@
+# AI Multi-Agent Healthcare System - Dependencies
+# run fronend
+cd frontend
+streamlit run app.py
+# run backend
+python -m app.main
+# FastAPI backend
+fastapi
+uvicorn
+python-multipart
+
+# ML & Data
+scikit-learn
+pandas
+numpy
+joblib
+
+# Gemini AI
+google-generativeai
+
+# Image processing
+Pillow
+
+# Frontend
+streamlit
+requests
+
+# Environment
+python-dotenv
